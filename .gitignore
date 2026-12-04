@@ -1,0 +1,7 @@
+Get-Content Server/src/server/DatabaseConnection.javaClient/bin/
+Server/bin/
+Client/uploads/
+Server/uploads/
+*.class
+*.log
+.env
